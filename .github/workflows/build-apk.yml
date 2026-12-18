@@ -46,6 +46,9 @@ jobs:
         with:
           gradle-version: '8.7'
 
+      - name: Extract Android project archive
+        run: unzip -q commonlight-android-app.zip -d commonlight-android-app
+
       - name: Locate Android project root
         id: locate
         run: |
